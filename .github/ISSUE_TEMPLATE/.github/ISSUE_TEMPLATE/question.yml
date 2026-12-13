@@ -1,0 +1,30 @@
+name: Question / Support
+description: Ask a question or get help with Flag-Finder.
+title: "[QUESTION] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Need help with Flag-Finder? Let us know what you're trying to do.
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What would you like to know?
+      placeholder: I would like to know...
+    validations:
+      required: true
+
+  - type: textarea
+    id: attempted
+    attributes:
+      label: What have you tried?
+      description: Tell us what you've already attempted.
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Include anything else that might help.
