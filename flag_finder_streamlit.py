@@ -1,20 +1,8 @@
 import streamlit as st
-import streamlit.components.v1 as components
 from PIL import Image, ImageDraw
 import json
 import os
 
-st.set_page_config(
-    page_title="Flag Finder",
-    page_icon="🏳️",
-)
-
-st.markdown(
-    """
-    <meta name="google-site-verification" content="VP_h96a1RKInZPnxtsMURIuxTDce8gaB4eB47lR9dPM" />
-    """,
-    unsafe_allow_html=True
-)
 # -------------------------
 # Setup
 # -------------------------
