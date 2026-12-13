@@ -21,6 +21,19 @@ Flag Finder is a Python project built with [NiceGUI](https://nicegui.io/) and [P
 | Pillow | Image handling |
 | JSON | Country and flag data |
 
+## Screenshots
+
+### NiceGUI
+![NiceGUI](screenshots/nicegui.png)
+website - https://flag-finder-96uf.onrender.com
+
+### Streamlit
+![Streamlit](screenshots/streamlit.png)
+website - https://flagfinder.streamlit.app/
+
+### Tkinter
+![Tkinter](screenshots/tkinter.png)
+
 ## 🚀 Getting Started
 
 ### 1. Clone the repository
