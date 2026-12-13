@@ -63,7 +63,7 @@ python flag_finder_streamlit.py
 ```
 or
 ```bash
-python <flag_finder_tkinter.py
+python flag_finder_tkinter.py
 ```
 
 
