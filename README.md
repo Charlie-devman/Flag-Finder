@@ -55,15 +55,15 @@ pip install -r requirements.txt
 Run the main Python application file:
 
 ```bash
-python <flag_finder_nicegui.py>.py
+python flag_finder_nicegui.py
 ```
 or
 ```bash
-python <flag_finder_streamlit.py>.py
+python flag_finder_streamlit.py
 ```
 or
 ```bash
-python <flag_finder_tkinter>.py
+python <flag_finder_tkinter.py
 ```
 
 
