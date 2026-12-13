@@ -1,66 +1,74 @@
 # Security Policy
 
+## Project Status
+
+Flag Finder is a completed project. No further feature development is currently planned.
+
+Although active development has finished, security vulnerabilities and significant security-related issues can still be reported.
+
 ## Supported Versions
 
-Flag-Finder is currently under active development.
+Security fixes will be considered for the latest version of Flag Finder available on the `main` branch.
 
-At this time, only the latest version of the project is supported with security updates.
+Older versions and unofficial modifications are not guaranteed to receive security updates.
 
 | Version | Supported |
 |---|---|
-| Latest | :white_check_mark: |
-| Older versions | :x: |
+| Latest version (`main`) | Yes, security reports considered |
+| Older versions | No |
+| Unofficial modifications | No |
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability in Flag-Finder, please help us by reporting it responsibly.
+If you discover a potential security vulnerability in Flag Finder, please report it responsibly.
 
-**Please do not disclose security vulnerabilities publicly through GitHub Issues.**
+**Please do not publish security vulnerabilities in public GitHub issues.**
 
-Instead, use GitHub's private vulnerability reporting feature:
+Instead, use GitHub's private vulnerability reporting feature if it is enabled for this repository:
 
-1. Visit the [Flag-Finder repository](https://github.com/Charlie-devman/Flag-Finder).
-2. Navigate to the **Security** tab.
-3. Select **Report a vulnerability**, if available.
-4. Provide a description of the vulnerability and steps to reproduce it.
+[Report a vulnerability](https://github.com/Charlie-devman/Flag-Finder/security/advisories/new)
 
-If private vulnerability reporting is unavailable, please contact the repository owner through GitHub to arrange a private report.
+If private vulnerability reporting is unavailable, contact the repository owner through their GitHub profile:
+
+[Charlie-devman](https://github.com/Charlie-devman)
 
 ## What to Include
 
 When reporting a vulnerability, please include:
 
-- A clear description of the issue.
-- Steps to reproduce the vulnerability.
+- A clear description of the potential vulnerability.
+- The steps required to reproduce the issue.
 - The potential impact.
-- Any relevant screenshots, logs or proof-of-concept examples.
+- Any relevant screenshots, logs or error messages.
+- Any suggested fixes, if available.
 
-Please avoid including sensitive personal information in your report.
+Please avoid including passwords, private information or other sensitive data in your report.
 
-## What Happens Next?
+## Response and Resolution
 
-Every report will be reviewed as soon as reasonably possible.
+Security reports will be reviewed when possible.
 
-Depending on the severity and complexity of the issue, we may:
+As Flag Finder is a completed project, response times and the availability of fixes cannot be guaranteed.
 
-- Investigate and verify the vulnerability.
-- Develop and test a fix.
-- Release an updated version.
-- Provide an update to the person who reported the issue.
+If a vulnerability is confirmed, appropriate corrective action may be taken depending on its severity and the project's maintenance status.
 
-Please understand that response and resolution times may vary.
+## Scope
+
+This policy applies to the official Flag Finder repository and its published application versions.
+
+It does not cover:
+
+- Unofficial forks or modified versions.
+- Third-party services and hosting platforms.
+- Security issues caused by a user's local environment.
+- Vulnerabilities in external dependencies that are unrelated to Flag Finder's own implementation.
 
 ## Responsible Disclosure
 
-We ask that security researchers:
+Please allow an opportunity for a vulnerability to be investigated before sharing technical details publicly.
 
-- Give us a reasonable opportunity to investigate and fix reported vulnerabilities.
-- Avoid accessing, modifying or deleting other people's data.
-- Avoid disrupting the service or its users.
-- Do not publicly disclose vulnerabilities before a fix has been made available.
-
-Thank you for helping keep Flag-Finder safe and secure!
+Thank you for helping keep Flag Finder safe.
 
 ---
 
-**Security is everyone's responsibility.**
+Maintained by [Charlie-devman](https://github.com/Charlie-devman).
