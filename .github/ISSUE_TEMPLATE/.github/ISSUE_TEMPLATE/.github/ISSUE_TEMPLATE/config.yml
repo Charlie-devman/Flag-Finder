@@ -1,0 +1,10 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/Charlie-devman/Flag-Finder/discussions
+    about: Ask general questions, share ideas or discuss Flag-Finder with the community.
+
+  - name: Security Vulnerability
+    url: https://github.com/Charlie-devman/Flag-Finder/security/advisories/new
+    about: Privately report a security vulnerability. Please do not report security issues publicly.
