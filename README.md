@@ -55,10 +55,17 @@ pip install -r requirements.txt
 Run the main Python application file:
 
 ```bash
-python <entry-point>.py
+python <flag_finder_nicegui.py>.py
+```
+or
+```bash
+python <flag_finder_streamlit.py>.py
+```
+or
+```bash
+python <flag_finder_tkinter>.py
 ```
 
-Replace `<entry-point>.py` with the name of the main application file.
 
 ## 📂 Project Data
 
